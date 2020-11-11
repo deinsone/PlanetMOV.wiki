@@ -9,7 +9,7 @@ All actions take place with planets, so any action refers to a specific object(p
 You can create any planet with specific shader and behavior script or leave it as it is
 
 PlanetMOV assumes that the planets config file is only "assets/planet-mov.json" than you should start with this file. So, you should look at the following topics:
-* [[Configuring planets|Configuring planets]]
+* [[Planets configuring|Configuring planets]]
 * Lua scripting
 * Glsl shading
 * UI navigation
