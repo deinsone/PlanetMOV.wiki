@@ -10,8 +10,8 @@ You can create any planet with specific shader and behavior script or leave it a
 
 PlanetMOV assumes that the planets config file is only "assets/planet-mov.json" than you should start with this file. So, you should look at the following topics:
 * [[Planets configuring|Configuring planets]]
-* Lua scripting
-* Glsl shading
-* UI navigation
+* [[Lua scripting|Lua scripting]]
+* [[Glsl shading|Glsl shaders]]
+* [[UI navigation|Navigation]]
 
 The headings above will help you learn PlanetMOV
