@@ -1,1 +1,2 @@
-How to configure planets...
+# Configuring planets
+Configuring planets
